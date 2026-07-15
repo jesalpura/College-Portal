@@ -1,0 +1,38 @@
+# Software Requirements Specification (SRS)
+
+## Tech Stack
+Frontend: React + Tailwind
+Backend: Node.js + Express
+Database: MySQL
+Auth: JWT
+Storage: Local / AWS S3
+
+## Core Modules
+
+### 1. Authentication
+- Login
+- Role-based access
+
+### 2. Application System
+- Apply for certificates
+- Upload documents
+- Track status
+
+### 3. Workflow Engine
+- Approval routing
+- Status transitions
+
+### 4. Certificate System
+- PDF generation
+- QR verification
+
+### 5. Attendance System (NEW)
+- Teacher marks attendance
+- Student views attendance
+- Reports & analytics
+
+## Non Functional Requirements
+- Secure APIs
+- Fast response (<3s)
+- Scalable structure
+- Audit logging

@@ -1,0 +1,72 @@
+# Database Design
+
+## STUDENTS
+- id
+- name
+- enrollment_no
+- department
+- semester
+- email
+- phone
+- password_hash
+
+## FACULTY
+- id
+- name
+- email
+- department
+- role
+
+## APPLICATIONS
+- id
+- student_id
+- service_type
+- status
+- current_stage
+- created_at
+
+## DOCUMENTS
+- id
+- application_id
+- file_path
+- file_type
+
+## APPROVALS
+- id
+- application_id
+- approver_id
+- decision
+- remarks
+
+## CERTIFICATES
+- id
+- application_id
+- certificate_number
+- pdf_path
+- qr_code(VARCHAR)
+
+## SUBJECTS (NEW)
+- id
+- name
+- code
+- department
+- semester
+
+## ATTENDANCE_SESSION (NEW)
+- id
+- subject_id
+- faculty_id
+- date
+- lecture_no
+
+## ATTENDANCE_RECORD (NEW)
+- id
+- session_id
+- student_id
+- status (PRESENT/ABSENT)
+
+## NOTIFICATIONS
+- id
+- student_id
+- message
+- status

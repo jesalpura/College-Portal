@@ -1,0 +1,25 @@
+# Project Structure
+
+backend/
+ ├── controllers/
+ ├── routes/
+ ├── models/
+ ├── services/
+ ├── middleware/
+ ├── utils/
+
+frontend/
+ ├── pages/
+ │   ├── student/
+ │   ├── faculty/
+ │   ├── admin/
+ │   ├── attendance/
+ |   ├── studentsectionstaff
+ │
+ ├── components/
+ ├── services/
+ ├── context/
+
+uploads/
+ ├── certificates/
+ ├── documents/

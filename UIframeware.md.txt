@@ -1,0 +1,68 @@
+# UI Wireframes (Updated Role-Based System)
+
+---
+
+## 1. Student UI
+- Dashboard
+- Apply Service
+- My Applications
+- Attendance
+- Certificates
+- Notifications
+
+---
+
+## 2. Faculty UI (Role-based views)
+
+### Assistant Professor
+- Mark Attendance
+- Review Assigned Applications (if any)
+
+### Associate Professor
+- Review Applications (department level)
+- View Attendance Reports
+- Approve basic requests
+
+### Professor
+- Advanced approvals
+- Department coordination view
+
+---
+
+## 3. HOD Dashboard (NEW CRITICAL ROLE)
+
+- Department Applications Overview
+- Approve/Reject Applications
+- Faculty workload monitoring
+- Attendance analytics (department-wise)
+- Final department-level approval authority
+
+---
+
+## 4. Student Section Dashboard (VERY IMPORTANT)
+
+- All incoming applications from all departments
+- Verify documents
+- Process certificates (Bonafide, TC, etc.)
+- Generate final documents
+- Manage registry records
+
+---
+
+## 5. Principal Dashboard
+
+- Final approval queue (high-level approvals only)
+- Institution-wide analytics
+- Department performance overview
+- Audit logs
+- System governance control
+
+---
+
+## 6. Admin Dashboard
+
+- User management (all roles)
+- System configuration
+- Role/permission control
+- Database monitoring
+- Reports and analytics

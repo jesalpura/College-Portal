@@ -1,0 +1,18 @@
+# Security Model
+
+## Authentication
+- JWT token based login
+
+## Authorization
+- Role-based access control
+
+## Roles
+- STUDENT
+- FACULTY
+- HOD
+- ADMIN
+
+## Rules
+- Students cannot access admin APIs
+- Faculty can only access assigned subjects
+- All actions logged

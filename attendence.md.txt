@@ -1,0 +1,16 @@
+# Attendance Module
+
+## Purpose
+Digital attendance tracking system for students.
+
+## Workflow
+Teacher → Session Creation → Mark Attendance → Submit → Store DB → Student View
+
+## Rules
+- One session per lecture
+- Attendance must be submitted same day
+- Editable before final submission only
+
+## Status Values
+- PRESENT
+- ABSENT

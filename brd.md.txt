@@ -1,0 +1,31 @@
+# Business Requirement Document (BRD)
+
+## Project Name
+Digital Student Service & Attendance Management System (DSSAMS)
+
+## Objective
+To digitize student services and attendance tracking in a unified platform to reduce paperwork and improve transparency.
+
+## Key Modules
+- Student Service System (Certificates, Applications)
+- Workflow-based Approval System
+- Document Management
+- Certificate Generation
+- Online Attendance System
+
+## Users
+- Students
+- Faculty
+- HOD
+- Student Section Staff
+- Admin
+
+## Problems Solved
+- Manual paperwork
+- Lack of transparency
+- Attendance tracking issues
+- Delayed approvals
+- Poor record management
+
+## Goal
+Single digital system for all student academic and administrative processes.

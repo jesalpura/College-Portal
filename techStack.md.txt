@@ -1,0 +1,19 @@
+# Tech Stack
+
+Frontend:
+- React
+- Tailwind CSS
+- Axios
+
+Backend:
+- Node.js
+- Express.js
+
+Database:
+- MySQL
+
+Auth:
+- JWT
+
+Storage:
+- Local / AWS S3

@@ -1,0 +1,34 @@
+# API Specification
+
+## AUTH
+POST /auth/login
+GET /auth/me
+
+## APPLICATIONS
+POST /applications
+GET /applications/my
+GET /applications/:id
+
+## DOCUMENTS
+POST /applications/:id/documents
+
+## APPROVALS
+GET /approvals/pending
+POST /approvals/:id/approve
+POST /approvals/:id/reject
+
+## CERTIFICATES
+POST /certificates/generate/:appId
+GET /certificates/:id/download
+
+## ATTENDANCE (NEW)
+
+### Teacher
+POST /attendance/session
+POST /attendance/submit
+
+### Student
+GET /attendance/my
+
+### Admin
+GET /attendance/report
